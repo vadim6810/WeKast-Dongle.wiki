@@ -1,14 +1,10 @@
-# Минимальные требования
+# WeKast Dongle
 
 ## Минимальные требования
 
-### Минимальные требования
-
-
-
-php 5.5, composer, etc
-
-minSdkVersion 16 (android 4.1)
+minSdkVersion 16 
+Тестовое устройство с android 4.1
+По тех заданию - minSdkVersion 19 (4.4.2) 
 
 
  # Header 1
