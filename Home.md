@@ -23,10 +23,11 @@ WeKast Dongle работает только в landscape.
 2. Connect to “GATEWAY”:8888
 
 3. Service (open sockets in service)
+
 Ping -> presentation id
+
 Upload
+
 Show(number of slide) 
+
 Сonfig
-
-
-
