@@ -31,16 +31,5 @@ Dongle receive json from ios application:
                   "ssid":"wekastrandom",
                   "pass":"87654321"}]}
 
-## Scenarios
-
-          ANDROID APPLICATION                                                    DONGLE
-                                                                1. Start on Dongle default Access Point 
-                                                                (with default SSID=wekast, pass=12345678)
-2. Connect to default Access Point started on Dongle
-
-
-
-
-
 
 
