@@ -36,13 +36,26 @@ Show(number of slide)
 ## JSON
 
 Where ssid and pass are randomly generated
+
 Dongle receive json from android application:
+
 {	"device":	"android",
+
 	"task":		[{"command":"accessPointConfig",
+
 				"ssid":"wekastrandom",
+
 				"pass":"87654321"}]}
+
 Dongle receive json from ios application:
+
 {	"device":	"ios",
+
 	"task":		[{"command":"accessPointConfig",
+
 				"ssid":"wekastrandom",
+
 				"pass":"87654321"}]}
+
+
+asd
