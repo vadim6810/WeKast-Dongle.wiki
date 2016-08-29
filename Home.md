@@ -66,4 +66,22 @@ Dongle receive json from ios application:
 }
 
 
+(`)
+
+(`{	
+
+"device":	"ios",
+
+	"task":		[{"command":"accessPointConfig",
+
+				"ssid":"wekastrandom",
+
+				"pass":"87654321"}]
+
+})
+
+(`)
+
+(`)
+
 asd
